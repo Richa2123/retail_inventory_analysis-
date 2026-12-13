@@ -1,4 +1,5 @@
 # Inventory & Supply Chain Dashboard
+![Dashboard preview](dashboard.png)
 
 **Tools:** PostgreSQL (pgAdmin), Excel (Power Query, PivotTables, PivotCharts, Slicers)
 **Data:** `retail_store_inventory.csv`, a synthetic practice dataset from Kaggle (73,100 rows, 15 columns, 5 stores, 20 products, 5 categories, 2022-01-01 to 2024-01-01)
